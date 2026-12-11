@@ -1,0 +1,6 @@
+.env
+*.log
+trade_copier_log.txt
+__pycache__/
+*.py[cod]
+.venv/
