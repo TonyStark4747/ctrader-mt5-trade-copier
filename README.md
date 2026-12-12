@@ -32,18 +32,6 @@ cTrader FIX account
         └── Closed position ► MT5 close order
 ```
 
-## Public-release requirements
-
-The original working folder must not be uploaded as-is. Before publishing:
-
-- Remove the raw `trade_copier_log.txt`.
-- Remove every hard-coded broker password, account password, login, token, and connection secret.
-- Rotate/revoke the credentials that were present in the original script.
-- Remove account numbers, order tickets, position IDs, balances, leverage, prices, and execution history.
-- Replace broker hosts and account identifiers with placeholders.
-- Use environment variables or a local untracked `.env` file for secrets.
-- Add `.env`, logs, exports, and runtime files to `.gitignore`.
-- Keep the public repository limited to sanitized source, documentation, and demo configuration.
 
 ## Configuration pattern
 
